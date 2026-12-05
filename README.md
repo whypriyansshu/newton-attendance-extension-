@@ -143,6 +143,14 @@ See [RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md) for the complete pre-release ch
 
 ---
 
+## Troubleshooting
+
+- **Session not detected:** Make sure you are signed in to `https://my.newtonschool.co`, reload the portal tab, and reopen the extension popup.
+- **Attendance data looks stale:** Use the in-extension refresh action or verify that background alarms are active in `chrome://extensions`.
+- **Changes after editing source files:** Open `chrome://extensions` and click **Reload** on the Newton Attendance card.
+
+---
+
 ## Contributing
 
 1. Fork this repository and create a feature branch from `main`.
